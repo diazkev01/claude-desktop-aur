@@ -56,6 +56,7 @@ pkgbase = claude-desktop
 	source = claude-desktop.sh
 	source = claude-desktop-sandboxed.sh
 	sha256sums = 2b50c019e70b263750255c446bab8db6ab1e50c7396d37ef6547cf118131da65
+	sha256sums = e547b559c486ebe6abe4755ca60d8dd05536c9cf3fdf989e7d20baf533079229
 	source_x86_64 = https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_19.39161.7_amd64.deb
 	depends_x86_64 = qemu-system-x86
 	depends_x86_64 = edk2-ovmf

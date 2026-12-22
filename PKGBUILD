@@ -95,7 +95,8 @@ source=("${pkgname}.sh"
         "claude-desktop-sandboxed.sh")
 source_x86_64=("${_baseurl}/${pkgname}_${pkgver}_amd64.deb")
 source_aarch64=("${_baseurl}/${pkgname}_${pkgver}_arm64.deb")
-sha256sums=('2b50c019e70b263750255c446bab8db6ab1e50c7396d37ef6547cf118131da65')
+sha256sums=('2b50c019e70b263750255c446bab8db6ab1e50c7396d37ef6547cf118131da65'
+            'e547b559c486ebe6abe4755ca60d8dd05536c9cf3fdf989e7d20baf533079229')
 sha256sums_x86_64=('e16e367db914e2976f631c686d8faeb0572fc1f78382d10f33526883730c6dba')
 sha256sums_aarch64=('6bc863db5da0664feb3811e27d04a9afe6ae617d3ed7516b092d773bc7d44ac7')
 
