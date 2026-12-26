@@ -1,0 +1,9 @@
+[claude-desktop]
+source = "apt"
+mirror = "https://downloads.claude.ai/claude-desktop/apt/stable"
+suite  = "stable"
+repo   = "main"
+pkg    = "claude-desktop"
+arch   = "amd64"
+strip_release = true
+
