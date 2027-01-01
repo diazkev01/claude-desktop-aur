@@ -56,7 +56,7 @@ It prints the new version if there is one, and exits with:
 
 ## Files
 
-- `PKGBUILD`, `.SRCINFO` and `claude-desktop.sh` are the package. They're the only files that go to the AUR.
+- `PKGBUILD`, `.SRCINFO`, `.nvchecker.toml`, and `claude-desktop.sh` are the only files submitted to the AUR. They provide the build instructions, version-check configuration, and supporting script.
 - `scripts/check-update.sh` finds new releases and compares dependencies.
 - `.github/workflows/update.yml` is the workflow.
 - `.github/aur_known_hosts` pins the AUR's SSH host keys.
